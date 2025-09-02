@@ -1,0 +1,49 @@
+.navbar-makeitall{
+    background-color: #fff;
+    color: rgb(121, 58, 58);
+    display: flex;
+    justify-content: center; 
+    padding: 10px !important;
+    position: sticky;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    align-items: center;
+}
+
+.nav-logo{
+    width: 250px;
+}
+
+.nav-link-hover {
+    font-weight: 500;
+    color: black;
+    transition: all 250ms ease-in-out !important;
+    cursor: pointer;
+}
+
+.nav-link-hover:hover{
+    transform:translateY(-5px); 
+    color: rgb(0, 0, 0);
+
+}
+
+.nav-item {
+    color: rgb(121, 58, 58);
+}
+
+.navbar-nav{
+    justify-content: center; 
+    align-items: center;
+    gap: 24px;
+}
+
+@media (max-width: 768px) {
+    .navbar-brand{
+        width: 50%;
+    }
+
+    .nav-logo{
+        width: 100% !important;
+    }
+
+}
+

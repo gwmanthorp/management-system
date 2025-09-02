@@ -1,0 +1,18 @@
+.taskBoxStyle {
+    background-color: #FFFDF5 !important;
+    border-color: #F6C113 !important;
+}
+
+.flexModal {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.timeInput {
+    display: flex;
+}
+
+.timeInput .taskBoxStyle.time {
+    width: 95% !important; 
+  }

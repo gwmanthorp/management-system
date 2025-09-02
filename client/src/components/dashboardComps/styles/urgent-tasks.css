@@ -1,0 +1,88 @@
+.urgent-tasks {
+    align-items: flex-start;
+    background-color: #ffffff;
+    border-radius: 3px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 350px;
+    overflow: hidden;
+    padding: 34px 24px;
+    position: relative;
+    width: 600px;
+  }
+  
+  .urgent-tasks .text-wrapper {
+    color: #272622;
+    font-family: "Inter-Regular", Helvetica;
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: normal;
+    margin-top: -1.00px;
+    position: relative;
+    width: fit-content;
+  }
+  
+  .urgent-tasks .warning-message {
+    align-items: center;
+    display: inline-flex;
+    flex: 0 0 auto;
+    gap: 18px;
+    position: relative;
+  }
+  
+  .urgent-tasks .vector {
+    height: 35px;
+    position: relative;
+    width: 35px;
+  }
+  
+  .urgent-tasks .line {
+    height: 60px;
+    object-fit: cover;
+    position: relative;
+    width: 1px;
+  }
+  
+  .urgent-tasks .this-is-a-warning-as {
+    color: #272622;
+    font-family: "Inter-Regular", Helvetica;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: normal;
+    position: relative;
+    width: 457px;
+  }
+  
+  .urgent-tasks .span {
+    color: #272622;
+    font-family: "Inter-Regular", Helvetica;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0;
+  }
+  
+  .urgent-tasks .text-wrapper-2 {
+    font-family: "Inter-Bold", Helvetica;
+    font-weight: 700;
+  }
+  
+  .urgent-tasks .text-wrapper-3 {
+    text-decoration: underline;
+  }
+  
+  .warningLink {
+    color: black;
+    font-weight: normal;
+  }
+
+  .warningLink:hover {
+    color: #F58414;
+  }
+
+  .urgentHeader {
+    font-size: 40px !important;
+    margin-top: -10px !important;
+  }

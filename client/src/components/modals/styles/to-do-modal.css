@@ -1,0 +1,119 @@
+.saveButton {
+    color: white !important;
+    background-color: #F6C113 !important;
+    border: 2px #F6C113 solid! important;
+    margin-bottom: 25px !important;
+}
+
+.saveButton:hover {
+    background-color: white !important;
+    border-color: #F6C113 !important;
+    color: #272622 !important;
+}
+
+.closeButton {
+    color: #272622 !important;
+    border: 2px #F6C113 solid !important;
+    background-color: white !important;
+
+}
+
+.form-control {
+    width: calc(100% - 20px) !important; 
+    margin: 0 auto !important; 
+    display: block !important; 
+    width: 350px !important;
+}
+
+.titleInput {
+    border: none !important;
+    font-size: 22px !important;
+    color: #272622 !important;
+    font-family: "Plus Jakarta Sans" !important;
+    
+}
+
+.titleGroup {
+    border-bottom: 1px #F6C113 solid;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+textarea.form-control {
+    width: calc(100% - 20px) !important; 
+    margin: 0 auto !important; 
+    display: block !important; 
+    width: 350px !important;
+    border: 1px #F6C113 solid;
+    background-color: #FFFDF5 !important;
+    color: #272622 !important;
+    font-family: "Plus Jakarta Sans" !important;
+}
+
+.modal-body {
+    padding: 20px !important;
+    text-align: center !important; 
+}
+
+.modal-footer {
+    border-top: none !important;
+    margin-right: 45px !important;
+}
+
+.task-modal .modal-dialog {
+    width: 468px !important;
+    margin-top: 200px;
+}
+
+/* Remove the blue focus outline for the input and textarea */
+.titleInput:focus, 
+.form-control:focus, 
+textarea.form-control:focus {
+    outline: none !important; 
+    box-shadow: none !important; 
+}
+
+.titleInput::placeholder {
+    font-size: 20px;
+    color: #727166 !important;
+}
+
+textarea.form-control::placeholder {
+    color: #727166!important; 
+    opacity: 1; 
+}
+
+/* .addTaskButton {
+    background-color: #F6C113 !important;
+    border: none !important;
+} */
+
+.addTaskButton {
+    background-color: #F6C113 !important;
+    color: #272622 !important;
+    border: none !important;
+    width: 60px !important;
+    height: 60px !important; 
+    border-radius: 50% !important; 
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    font-size: 45px !important; 
+    padding: 0 !important; 
+    padding-bottom: 7px !important;
+
+    position: fixed !important; 
+    bottom: 40px !important; 
+    right: 40px !important; 
+    z-index: 12 !important; 
+    box-shadow: 1px 3px 1.5px rgba(0, 0, 0, 0.25);
+}
+
+.addTaskButton:hover {
+    background-color: #F58414 !important; 
+    color: white !important;
+}
+
+.knowledgeDrop {
+    background-color: yellow !important;
+}

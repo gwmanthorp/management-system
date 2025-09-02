@@ -1,0 +1,82 @@
+[
+    {
+        "id": 0,
+        "title": "Accessing the Database",
+        "technical": true,
+        "topic": "Database",
+        "description": "To access the company’s main database, you’ll need the secure login credentials provided by the IT department. Once authenticated, use a database management tool like MySQL Workbench or pgAdmin to connect. It’s crucial to follow data access protocols and avoid unauthorized queries to prevent data corruption or security breaches. Always log your changes and coordinate with your team before making any updates, as multiple simultaneous modifications can lead to unexpected issues.",
+        "role": "m"
+    },
+    {
+        "id": 1,
+        "title": "Ordering Printer Paper",
+        "technical": false,
+        "topic": "Admin",
+        "description": "To order printer paper, visit the OfficeMart portal using the company’s login credentials. Select the appropriate paper size (typically A4 for office printers) and specify the required quantity. Orders over $50 qualify for free next-day delivery. In case you face issues with the portal or need a rush order, contact the administrative team for further assistance.",
+        "role": "u"
+    },
+    {
+        "id": 2,
+        "title": "How to Close Vim",
+        "technical": true,
+        "topic": "Programming",
+        "description": "Closing Vim can be confusing for new users. First, press 'Esc' to ensure you’re in normal mode, then type ':q' to quit. If there are unsaved changes, use ':wq' to save and exit or ':q!' to quit without saving. Vim’s modal nature takes some time to get used to, but mastering its commands greatly enhances productivity in text editing.",
+        "role": "u"
+    },
+    {
+        "id": 3,
+        "title": "Standards for Code Documentation",
+        "technical": true,
+        "topic": "Standards",
+        "description": "Clear and consistent code documentation is essential for maintainability. Follow our coding standards guide, which requires inline comments for complex logic, module-level docstrings, and README files for each project. Proper documentation helps new team members understand the codebase more easily and aids in troubleshooting. Always review and update documentation when making significant changes to the code.",
+        "role": "m"
+    },
+    {
+        "id": 4,
+        "title": "Setting Up a New Employee",
+        "technical": false,
+        "topic": "Admin",
+        "description": "Setting up a new employee involves several administrative tasks, including creating their company email, setting up access to required software, and issuing a company ID badge. Coordinate with IT to set up any technical access and arrange a desk with required supplies. Once these steps are complete, provide the new employee with an orientation packet and schedule introductory meetings with their team.",
+        "role": "u"
+    },
+    {
+        "id": 5,
+        "title": "Troubleshooting Printer Issues",
+        "technical": false,
+        "topic": "Printing",
+        "description": "If the printer is malfunctioning, first check the display panel for error messages. Common issues include paper jams, low ink, or network connection problems. Follow the on-screen instructions to resolve simple issues. For network-related problems, restart the printer and check the connection. If issues persist, contact the IT department or consult the printer’s user manual for further troubleshooting steps.",
+        "role": "u"
+    },
+    {
+        "id": 6,
+        "title": "Understanding Database Indexing",
+        "technical": true,
+        "topic": "Database",
+        "description": "Database indexing is a technique used to optimize query performance by creating pointers to data. Proper indexing can significantly reduce the time it takes to retrieve data, especially in large databases. However, excessive or poorly designed indexes can slow down write operations. Before adding an index, evaluate its impact on database performance and consult with the database team if needed.",
+        "role": "m"
+    },
+    {
+        "id": 7,
+        "title": "Guidelines for Email Communication",
+        "technical": false,
+        "topic": "Standards",
+        "description": "Effective email communication is essential in a professional environment. Always use a clear subject line, keep your message concise, and avoid using informal language. When addressing sensitive topics, consider using polite and diplomatic language. If attaching files, ensure they’re appropriately named and explain their contents in the email body. For urgent matters, follow up with a brief call or message.",
+        "role": "u"
+    },
+    {
+        "id": 8,
+        "title": "Connecting to the VPN",
+        "technical": true,
+        "topic": "Programming",
+        "description": "Connecting to the company VPN allows secure access to internal resources when working remotely. Use the VPN client installed on your device and log in with your company credentials. Ensure that you have a stable internet connection before connecting. If you experience connectivity issues, check your internet speed or restart the VPN client. Always disconnect from the VPN when not in use to conserve network bandwidth.",
+        "role": "m"
+    },
+    {
+        "id": 9,
+        "title": "Replacing Printer Toner",
+        "technical": false,
+        "topic": "Printing",
+        "description": "When the printer’s toner level is low, an alert will display on the printer’s screen. To replace the toner, open the designated compartment and remove the old cartridge carefully. Insert the new cartridge, following the alignment guides inside the compartment, and close the lid securely. Be sure to dispose of used cartridges according to company recycling policies. Contact the admin team if assistance is needed.",
+        "role": "u"
+    }
+]

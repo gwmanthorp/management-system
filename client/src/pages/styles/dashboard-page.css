@@ -1,0 +1,132 @@
+.dashboard-body{
+  background-color: #f6f6f4;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  grid-template-rows: auto auto;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+
+.dashboard-section{
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 3px;
+  box-shadow: 0 1px 3px 1.5px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+
+}
+
+.gradient-circle {
+    width: 25px; 
+    height: 25px; 
+    border-radius: 50%; 
+    background: linear-gradient(90deg, #ffff00, #ff6400); 
+  }
+  
+  .workload-key {
+    display: flex;
+    gap: 10px;
+  }
+
+  .workload-header {
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+  }
+
+  .workload-subhead {
+    font-weight: bold;
+  }
+
+  .workload-chart-headers {
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: bold !important;
+    margin-left: 0px;
+    margin-top: 10px;
+    margin-bottom: -40px;
+  }
+
+  .drag-chart {
+    margin-left: 100px;
+    height: 1000px;
+  }
+
+  .projected-project-circle {
+    width: 25px; 
+    height: 25px; 
+    border-radius: 50%; 
+    background: #F6C113;
+  }
+
+  .behind-project-circle {
+    width: 25px; 
+    height: 25px; 
+    border-radius: 50%; 
+    background: #FF3938; 
+  }
+  
+  .ahead-project-circle {
+    width: 25px; 
+    height: 25px; 
+    border-radius: 50%; 
+    background: #23B83D; 
+  }
+
+  .key-wrapper{
+    display: flex;
+    gap: 10px;
+  }
+
+  .key-row{
+    display: flex;
+    gap: 10px;
+    margin: 2.5px 0px;
+    overflow: auto;
+  }
+
+  .project-header{
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    align-items: top;
+  }
+
+  .workload-reassign-tasks{
+    color: #808080;
+    line-height: 85%;
+  }
+
+  @media (max-width: 1080px) {
+    .dashboard-body{
+      grid-template-columns: 100%;
+    }
+    .dashboard-section{
+      height: auto;
+      
+    }
+
+    .project-header{
+      flex-direction: column;
+
+    }
+
+    }
+
+    @media (max-width: 650px) {
+      .key-wrapper{
+        display: flex;
+        flex-direction: column;
+      }
+
+    }
+
+
+

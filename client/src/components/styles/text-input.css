@@ -1,0 +1,20 @@
+.usernameInput {
+    font-size : 16;
+    border: 1px solid #F6C113;
+    border-radius: 3px;
+    width: 350px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 10px;
+    color: #272622;
+}
+
+.usernameInput::placeholder {
+    color: #727166;
+}
+
+@media screen and (max-width: 475px) {
+    .usernameInput {
+        width: 250px;
+    }
+}

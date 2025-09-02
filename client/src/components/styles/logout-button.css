@@ -1,0 +1,29 @@
+
+
+
+.logout-button {
+    background-image: url('../../assets/pfp.svg'); 
+    background-color: transparent;
+    border: none;
+    color: white;
+    background-size: contain; 
+    background-position: center;
+    background-repeat: no-repeat; 
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0; 
+    border-radius: 50%; 
+    width: 50px;
+    height: 50px; 
+    transition: all 0.25s ease;
+}
+
+/* .logout-button:hover {
+    background-color: rgba(255, 0, 0, 0.713);
+} */
+
+
+.logout-button:hover {
+    background-color: transparent; 
+    filter: brightness(0.5) invert(0); 
+}

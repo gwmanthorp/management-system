@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "assignedTo": "manager@make-it-all.co.uk",
+        "projectId": 1,
+        "title": "Make Website",
+        "desc": "Design the homepage layout and implement responsive design",
+        "hoursNeeded": 20,
+        "completed": false,
+        "dueDate": "29-10-2024"
+    },
+    {
+        "id": 2,
+        "assignedTo": "manager@make-it-all.co.uk",
+        "projectId": 1,
+        "title": "Setup Database",
+        "desc": "Setup MySQL database with tables for users, products, and orders",
+        "hoursNeeded": 15,
+        "completed": true,
+        "dueDate": "30-10-2024"
+    },
+    {
+        "id": 3,
+        "assignedTo": "manager@make-it-all.co.uk",
+        "projectId": 2,
+        "title": "Create API",
+        "desc": "Develop RESTful API for user authentication and data retrieval",
+        "hoursNeeded": 25,
+        "completed": false,
+        "dueDate": "6-11-2024"
+    },
+    {
+        "id": 4,
+        "assignedTo": "user@make-it-all.co.uk",
+        "projectId": 2,
+        "title": "Write Unit Tests",
+        "desc": "Write unit tests for the API endpoints using Jest",
+        "hoursNeeded": 10,
+        "completed": false,
+        "dueDate": "6-11-2024"
+    },
+    {
+        "id": 5,
+        "assignedTo": "user@make-it-all.co.uk",
+        "projectId": 3,
+        "title": "Frontend Integration",
+        "desc": "Integrate the frontend with the API for dynamic content loading",
+        "hoursNeeded": 30,
+        "completed": true,
+        "dueDate": "10-11-2024"
+    },
+    {
+        "id": 6,
+        "assignedTo": "user@make-it-all.co.uk",
+        "projectId": 3,
+        "title": "Performance Optimization",
+        "desc": "Optimize database queries and reduce load time by caching data",
+        "hoursNeeded": 8,
+        "completed": false,
+        "dueDate": "20-11-2024"
+    },
+    {
+        "id": 7,
+        "assignedTo": "user@make-it-all.co.uk",
+        "projectId": 4,
+        "title": "Fix UI Bugs",
+        "desc": "Fix layout issues in mobile view and improve accessibility",
+        "hoursNeeded": 12,
+        "completed": true,
+        "dueDate": "16-11-2024"
+    },
+    {
+        "id": 8,
+        "assignedTo": "user@make-it-all.co.uk",
+        "projectId": 4,
+        "title": "Deploy Application",
+        "desc": "Deploy the application to production environment on AWS",
+        "hoursNeeded": 5,
+        "completed": false,
+        "dueDate": "28-11-2024"
+    }
+]

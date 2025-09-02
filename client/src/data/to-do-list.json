@@ -1,0 +1,34 @@
+[
+    {
+    "id": "to-do-0",
+    "owner": "user@make-it-all.co.uk",
+    "title": "Make a cup of tea",
+    "desc": "Put the kettle on, wait 5 minutes, pour into a cup, add milk, add sugar, drink",
+    "completed": true
+    },
+    {
+    "id": "to-do-1" ,
+    "owner": "manager@make-it-all.co.uk",
+    "title": "Hire Jonah",
+    "desc": "Hire Jonah for being helpful",
+    "completed": false
+    },
+    {
+    "id": "to-do-2" ,
+    "owner": "user@make-it-all.co.uk",
+    "title": "Ask for a raise",
+    "desc": "When the boss asks how the project is going, ask for a raise",
+    "completed": false
+    },
+    {
+    "id": "to-do-3",
+    "owner": "manager@make-it-all.co.uk",
+    "title": "Switch employees around ",
+    "desc": "Change the order of employees in the office",
+    "completed": true
+    }
+
+]
+  
+  
+

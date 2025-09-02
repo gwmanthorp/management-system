@@ -1,0 +1,83 @@
+.knowledgeDrop {
+    background-color: #FFFDF5 !important;
+    border-radius: 3px;
+    font-family: 'Plus Jakarta Sans';
+    color: #727166;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 45px;
+    width: 160px;
+    border-color: #F6C113;
+    -webkit-appearance: none;  
+    -moz-appearance: none; 
+    appearance: none;  
+    background: url(../../../assets/Arrow.svg) no-repeat left white;
+    background-position: calc(100% - 125px) center;
+}
+/* 24cob290/client/src/assets/Arrow.svg */
+.dropdownsFlex {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+}
+
+.modal-top {
+    margin-top: -15px;
+    padding-left: 55px;
+    padding-right: 55px;
+}
+
+.closeMargin {
+    margin-bottom: 25px !important;
+}
+
+.closeMargin:hover {
+    background-color: #ffefb0 !important;
+}
+
+.knowledge-modal-line .modal-header {
+    border-bottom: none !important;
+}
+
+.knowledgeModal {
+    margin-top: 90px !important;
+}
+
+.addCategoryModalButton {
+    border-color: #F6C113 !important
+}
+
+@media screen and (max-width: 490px)  {
+    .modal-top {
+        padding-left: 35px;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .modal-top {
+        padding-left: 20px;
+    }
+}
+
+@media screen and (max-width: 410px) {
+    .titleInput {
+        width: 250px !important;
+    }
+}
+
+@media screen and (max-width: 390px) {
+    .titleInput {
+        width: 250px !important;
+    }
+
+    .dropdownsFlex {
+        flex-direction: column;
+    }
+
+    .knowledgeDrop {
+        width: 250px;
+        background-position: calc(100% - 30px) center;
+    }
+}
+
+

@@ -1,0 +1,13 @@
+[
+    {
+        "username": "user@make-it-all.co.uk",
+        "hashed_password": "testing1!",
+        "level": "u"
+    },
+    {
+        "username": "manager@make-it-all.co.uk",
+        "hashed_password": "testing1!",
+        "level": "m"
+    }
+]
+
